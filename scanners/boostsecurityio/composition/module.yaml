@@ -17,8 +17,10 @@ steps:
       format: metadata
       command:
         docker:
-          image: ghcr.io/boostsecurityio/scanner-publishing/boost-scanner-composition:028363c@sha256:b83e2a8d516c15134db261080fb0e61ed9d7c3e14a9fe5e0b21ec9fc64347536
+          image: ghcr.io/martin-boost-dev/boost-scanner-composition:mt-1-891aab5@sha256:d0fb8afe22d7bb5f5aad671b6fe199eeb3e38d29f3280dbcf8b238f5ddc89323
           command: scan
           workdir: /src
           environment:
             XDG_CONFIG_HOME: /tmp
+            BOOST_COMPOSITION_NEW_METADATA: "1"
+            BOOST_COMPOSITION_ALLOW_REPO_RULES: "false"
