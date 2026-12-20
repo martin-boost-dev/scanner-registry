@@ -17,7 +17,7 @@ steps:
       format: metadata
       command:
         docker:
-          image: ghcr.io/martin-boost-dev/boost-scanner-composition:m4b-4549902@sha256:1f4c5d4ec1350acbaf4d531f608ce2fa37bba7f4adb6580f0ea1304ca406a80b
+          image: 'ghcr.io/martin-boost-dev/boost-scanner-composition:m5a-8fdae03@sha256:9546bb9234b6aba28cd0a9ea4f8c19ba4f96b74b9dac652178fc9c79ce0e94fa'
           command: scan
           workdir: /src
           environment:
